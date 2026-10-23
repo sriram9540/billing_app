@@ -1,0 +1,6 @@
+{
+  "name": "WinStore Offline Billing",
+  "description": "Fast offline Windows billing application for store management with Customer, Wholesale, Mechanic tiers, barcode scanner, sticker printing, and adaptive A4 billing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
